@@ -5,8 +5,7 @@ aggregated_rating_count - num of external critic scores
 dlcs - convert array to int for num of dlcs  
 game_engines - game engine used, returns array  
 involved_companies - companies who developed the game  
-language_supports - supported languages  
-multiplayer_modes - modes for multiplayer  
-parent_game - if DLC/expansion/part of bundle  
+language_supports - supported languages   
 platforms - platforms game was released on  
-player_perspectives - perspective of in-game player  
+player_perspectives - perspective of in-game player
+localization - if game has localization in certain regions  
